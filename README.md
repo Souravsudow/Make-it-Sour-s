@@ -1,6 +1,6 @@
-# 🚀 Make It Sour's
+#  🚀 - 🚀 Make It Sour's 🚀- 🚀 
 
-### Transform Any Resume Into a World-Class SWE Resume
+### Transform Any Resume Into a World-Class SWE Resume... 🚀 
 
 **Make It Sour's** is an AI-powered resume transformation platform that converts any resume into the industry-renowned **Jake's Resume** format using AI processing, a live progress pipeline, and LaTeX output.
 
